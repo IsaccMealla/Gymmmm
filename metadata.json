@@ -1,0 +1,6 @@
+{
+  "name": "Body Solid",
+  "description": "Portal de gestión de gimnasios premium con control de accesos, roles (Admin, Entrenador, Cliente), rutinas interactivas y CRUD de miembros en tiempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
